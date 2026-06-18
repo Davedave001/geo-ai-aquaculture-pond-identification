@@ -1,0 +1,12 @@
+# Unrelated personal/work files in this directory
+EUDR Report exec summary NEW.pdf
+Test Jos 15 June -a.docx
+Test Jos 15 June -a (1).docx
+
+# CatBoost training artifacts
+catboost_info/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
